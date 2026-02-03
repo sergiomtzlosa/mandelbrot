@@ -1,0 +1,51 @@
+\documentclass{article}
+\usepackage[margin=1cm]{geometry}
+\usepackage{mandelbrot} % Load package from local directory
+
+\begin{document}
+
+\section*{Mandelbrot Set (Grayscale)}
+
+\MandelbrotSetup{
+    x-min = -2.0, x-max = 0.5,
+    y-min = -1.2, y-max = 1.2,
+    step = 0.05,
+    max-iterations = 20
+}
+
+\DrawMandelbrot
+
+\section*{Mandelbrot Set (Colored)}
+
+\MandelbrotSetup{
+	x-min = -2.0, x-max = 0.5,
+	y-min = -1.2, y-max = 1.2,
+	step = 0.05,
+	max-iterations = 20,
+	color-start = blue!80!black,  % Start color (inner/outside)
+	color-end = white             % End color
+}
+\DrawMandelbrot
+
+
+\MandelbrotSetup{
+    color-start = red,
+    color-end = yellow,
+    step = 0.1,
+    max-iterations = 30
+}
+
+\DrawMandelbrot
+
+\section*{Mandelbrot Set (Blue/White)}
+
+\MandelbrotSetup{
+    color-start = blue!80!black,
+    color-end = cyan!10!white,
+    step = 0.1,
+    max-iterations = 30
+}
+
+\DrawMandelbrot
+
+\end{document}

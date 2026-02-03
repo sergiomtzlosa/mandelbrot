@@ -1,0 +1,140 @@
+%%
+%% This is file `mandelbrot.sty',
+%% generated with the docstrip utility.
+%%
+%% The original source files were:
+%%
+%% mandelbrot.dtx  (with options: `package')
+%% 
+%% This is a generated file.
+%% 
+%% Copyright (C) 2023 by Sid
+%% 
+%% This work may be distributed and/or modified under the
+%% conditions of the LaTeX Project Public License, either version 1.3
+%% of this license or (at your option) any later version.
+%% The latest version of this license is in
+%%   http://www.latex-project.org/lppl.txt
+%% and version 1.3 or later is part of all distributions of LaTeX
+%% version 2005/12/01 or later.
+%% 
+\RequirePackage{expl3}
+\ProvidesExplPackage{mandelbrot}{2023/10/26}{1.1.0}{Mandelbrot generation}
+
+\RequirePackage{l3keys2e}
+\RequirePackage{xcolor}
+\RequirePackage{xparse}
+
+\fp_new:N \l__mandelbrot_xmin_fp
+\fp_new:N \l__mandelbrot_xmax_fp
+\fp_new:N \l__mandelbrot_ymin_fp
+\fp_new:N \l__mandelbrot_ymax_fp
+\fp_new:N \l__mandelbrot_step_fp
+\fp_new:N \l__mandelbrot_max_iter_fp
+\fp_new:N \l__mandelbrot_cx_fp
+\fp_new:N \l__mandelbrot_cy_fp
+\fp_new:N \l__mandelbrot_zx_fp
+\fp_new:N \l__mandelbrot_zy_fp
+\fp_new:N \l__mandelbrot_zx_sq_fp
+\fp_new:N \l__mandelbrot_zy_sq_fp
+\fp_new:N \l__mandelbrot_temp_fp
+
+\int_new:N \l__mandelbrot_iter_int
+\dim_new:N \l__mandelbrot_pixel_size_dim
+\tl_new:N \l__mandelbrot_color_start_tl
+\tl_new:N \l__mandelbrot_color_end_tl
+\keys_define:nn { mandelbrot }
+  {
+    x-min .fp_set:N = \l__mandelbrot_xmin_fp,
+    x-min .initial:n = -2.0,
+    x-max .fp_set:N = \l__mandelbrot_xmax_fp,
+    x-max .initial:n = 1.0,
+    y-min .fp_set:N = \l__mandelbrot_ymin_fp,
+    y-min .initial:n = -1.5,
+    y-max .fp_set:N = \l__mandelbrot_ymax_fp,
+    y-max .initial:n = 1.5,
+    step .fp_set:N = \l__mandelbrot_step_fp,
+    step .initial:n = 0.05,
+    max-iterations .fp_set:N = \l__mandelbrot_max_iter_fp,
+    max-iterations .initial:n = 20,
+    pixel-size .dim_set:N = \l__mandelbrot_pixel_size_dim,
+    pixel-size .initial:n = 2pt,
+    color-start .tl_set:N = \l__mandelbrot_color_start_tl,
+    color-start .initial:n = black,
+    color-end .tl_set:N = \l__mandelbrot_color_end_tl,
+    color-end .initial:n = white,
+  }
+\NewDocumentCommand{\MandelbrotSetup}{ m }
+  {
+    \keys_set:nn { mandelbrot } { #1 }
+  }
+
+\NewDocumentCommand{\DrawMandelbrot}{ }
+  {
+    \mandelbrot_draw:
+  }
+\cs_new:Nn \mandelbrot_draw:
+  {
+    \par
+    \group_begin:
+    \offinterlineskip
+    \fp_step_inline:nnnn { \l__mandelbrot_ymin_fp } { \l__mandelbrot_step_fp } { \l__mandelbrot_ymax_fp }
+      {
+        \fp_set:Nn \l__mandelbrot_cy_fp { ##1 }
+        \hbox_to_wd:nn { \linewidth }
+          {
+            \hss
+            \fp_step_inline:nnnn { \l__mandelbrot_xmin_fp } { \l__mandelbrot_step_fp } { \l__mandelbrot_xmax_fp }
+              {
+                \fp_set:Nn \l__mandelbrot_cx_fp { ####1 }
+                \mandelbrot_calculate:
+                \mandelbrot_render:
+              }
+            \hss
+          }
+        \par
+      }
+    \group_end:
+  }
+
+\cs_new:Nn \mandelbrot_calculate:
+  {
+    \fp_zero:N \l__mandelbrot_zx_fp
+    \fp_zero:N \l__mandelbrot_zy_fp
+    \fp_zero:N \l__mandelbrot_zx_sq_fp
+    \fp_zero:N \l__mandelbrot_zy_sq_fp
+
+    \int_zero:N \l__mandelbrot_iter_int
+
+    \bool_do_while:nn
+      {
+        \bool_lazy_and_p:nn
+          { \int_compare_p:nNn \l__mandelbrot_iter_int < { \fp_to_int:n { \l__mandelbrot_max_iter_fp } } }
+          { \fp_compare_p:nNn { \l__mandelbrot_zx_sq_fp + \l__mandelbrot_zy_sq_fp } < { 4 } }
+      }
+      {
+        % y_new = 2*x*y + cy
+        \fp_set:Nn \l__mandelbrot_temp_fp { 2 * \l__mandelbrot_zx_fp * \l__mandelbrot_zy_fp + \l__mandelbrot_cy_fp }
+        % x_new = x^2 - y^2 + cx
+        \fp_set:Nn \l__mandelbrot_zx_fp { \l__mandelbrot_zx_sq_fp - \l__mandelbrot_zy_sq_fp + \l__mandelbrot_cx_fp }
+        \fp_set:Nn \l__mandelbrot_zy_fp { \l__mandelbrot_temp_fp }
+        \fp_set:Nn \l__mandelbrot_zx_sq_fp { \l__mandelbrot_zx_fp * \l__mandelbrot_zx_fp }
+        \fp_set:Nn \l__mandelbrot_zy_sq_fp { \l__mandelbrot_zy_fp * \l__mandelbrot_zy_fp }
+        \int_incr:N \l__mandelbrot_iter_int
+      }
+  }
+
+\cs_new:Nn \mandelbrot_render:
+  {
+    \int_compare:nNnTF \l__mandelbrot_iter_int = { \fp_to_int:n { \l__mandelbrot_max_iter_fp } }
+      { \color{black} }
+      {
+        \fp_set:Nn \l__mandelbrot_temp_fp { (\l__mandelbrot_iter_int / \l__mandelbrot_max_iter_fp) * 100 }
+        \color { \l__mandelbrot_color_start_tl ! \fp_to_decimal:N \l__mandelbrot_temp_fp ! \l__mandelbrot_color_end_tl }
+      }
+    \rule{ \l__mandelbrot_pixel_size_dim } { \l__mandelbrot_pixel_size_dim }
+  }
+
+\endinput
+%%
+%% End of file `mandelbrot.sty'.

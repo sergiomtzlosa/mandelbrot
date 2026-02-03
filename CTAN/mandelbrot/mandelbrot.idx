@@ -1,0 +1,147 @@
+\indexentry{RequirePackage={\verbatim@font \verb*&\RequirePackage&}|hdclindex{4}{}}{2}
+\indexentry{ProvidesExplPackage={\verbatim@font \verb*&\ProvidesExplPackage&}|hdclindex{5}{}}{3}
+\indexentry{RequirePackage={\verbatim@font \verb*&\RequirePackage&}|hdclindex{7}{}}{5}
+\indexentry{RequirePackage={\verbatim@font \verb*&\RequirePackage&}|hdclindex{8}{}}{6}
+\indexentry{RequirePackage={\verbatim@font \verb*&\RequirePackage&}|hdclindex{9}{}}{7}
+\indexentry{fp commands:=\pkg{fp} commands:>fp_new:N={\verbatim@font \verb*&\fp&\_\verb*&new:N&}|hdclindex{11}{}}{9}
+\indexentry{mandelbrot internal commands:=\pkg{mandelbrot} internal commands:>mandelbrot_xmin_fp={\verbatim@font \verb*&\l&\_\_\verb*&mandelbrot&\_\verb*&xmin&\_\verb*&fp&}|hdclindex{11}{}}{9}
+\indexentry{fp commands:=\pkg{fp} commands:>fp_new:N={\verbatim@font \verb*&\fp&\_\verb*&new:N&}|hdclindex{12}{}}{10}
+\indexentry{mandelbrot internal commands:=\pkg{mandelbrot} internal commands:>mandelbrot_xmax_fp={\verbatim@font \verb*&\l&\_\_\verb*&mandelbrot&\_\verb*&xmax&\_\verb*&fp&}|hdclindex{12}{}}{10}
+\indexentry{fp commands:=\pkg{fp} commands:>fp_new:N={\verbatim@font \verb*&\fp&\_\verb*&new:N&}|hdclindex{13}{}}{11}
+\indexentry{mandelbrot internal commands:=\pkg{mandelbrot} internal commands:>mandelbrot_ymin_fp={\verbatim@font \verb*&\l&\_\_\verb*&mandelbrot&\_\verb*&ymin&\_\verb*&fp&}|hdclindex{13}{}}{11}
+\indexentry{fp commands:=\pkg{fp} commands:>fp_new:N={\verbatim@font \verb*&\fp&\_\verb*&new:N&}|hdclindex{14}{}}{12}
+\indexentry{mandelbrot internal commands:=\pkg{mandelbrot} internal commands:>mandelbrot_ymax_fp={\verbatim@font \verb*&\l&\_\_\verb*&mandelbrot&\_\verb*&ymax&\_\verb*&fp&}|hdclindex{14}{}}{12}
+\indexentry{fp commands:=\pkg{fp} commands:>fp_new:N={\verbatim@font \verb*&\fp&\_\verb*&new:N&}|hdclindex{15}{}}{13}
+\indexentry{mandelbrot internal commands:=\pkg{mandelbrot} internal commands:>mandelbrot_step_fp={\verbatim@font \verb*&\l&\_\_\verb*&mandelbrot&\_\verb*&step&\_\verb*&fp&}|hdclindex{15}{}}{13}
+\indexentry{fp commands:=\pkg{fp} commands:>fp_new:N={\verbatim@font \verb*&\fp&\_\verb*&new:N&}|hdclindex{16}{}}{14}
+\indexentry{mandelbrot internal commands:=\pkg{mandelbrot} internal commands:>mandelbrot_max_iter_fp={\verbatim@font \verb*&\l&\_\_\verb*&mandelbrot&\_\verb*&max&\_\verb*&iter&\_\verb*&fp&}|hdclindex{16}{}}{14}
+\indexentry{fp commands:=\pkg{fp} commands:>fp_new:N={\verbatim@font \verb*&\fp&\_\verb*&new:N&}|hdclindex{17}{}}{15}
+\indexentry{mandelbrot internal commands:=\pkg{mandelbrot} internal commands:>mandelbrot_cx_fp={\verbatim@font \verb*&\l&\_\_\verb*&mandelbrot&\_\verb*&cx&\_\verb*&fp&}|hdclindex{17}{}}{15}
+\indexentry{fp commands:=\pkg{fp} commands:>fp_new:N={\verbatim@font \verb*&\fp&\_\verb*&new:N&}|hdclindex{18}{}}{16}
+\indexentry{mandelbrot internal commands:=\pkg{mandelbrot} internal commands:>mandelbrot_cy_fp={\verbatim@font \verb*&\l&\_\_\verb*&mandelbrot&\_\verb*&cy&\_\verb*&fp&}|hdclindex{18}{}}{16}
+\indexentry{fp commands:=\pkg{fp} commands:>fp_new:N={\verbatim@font \verb*&\fp&\_\verb*&new:N&}|hdclindex{19}{}}{17}
+\indexentry{mandelbrot internal commands:=\pkg{mandelbrot} internal commands:>mandelbrot_zx_fp={\verbatim@font \verb*&\l&\_\_\verb*&mandelbrot&\_\verb*&zx&\_\verb*&fp&}|hdclindex{19}{}}{17}
+\indexentry{fp commands:=\pkg{fp} commands:>fp_new:N={\verbatim@font \verb*&\fp&\_\verb*&new:N&}|hdclindex{20}{}}{18}
+\indexentry{mandelbrot internal commands:=\pkg{mandelbrot} internal commands:>mandelbrot_zy_fp={\verbatim@font \verb*&\l&\_\_\verb*&mandelbrot&\_\verb*&zy&\_\verb*&fp&}|hdclindex{20}{}}{18}
+\indexentry{fp commands:=\pkg{fp} commands:>fp_new:N={\verbatim@font \verb*&\fp&\_\verb*&new:N&}|hdclindex{21}{}}{19}
+\indexentry{mandelbrot internal commands:=\pkg{mandelbrot} internal commands:>mandelbrot_zx_sq_fp={\verbatim@font \verb*&\l&\_\_\verb*&mandelbrot&\_\verb*&zx&\_\verb*&sq&\_\verb*&fp&}|hdclindex{21}{}}{19}
+\indexentry{fp commands:=\pkg{fp} commands:>fp_new:N={\verbatim@font \verb*&\fp&\_\verb*&new:N&}|hdclindex{22}{}}{20}
+\indexentry{mandelbrot internal commands:=\pkg{mandelbrot} internal commands:>mandelbrot_zy_sq_fp={\verbatim@font \verb*&\l&\_\_\verb*&mandelbrot&\_\verb*&zy&\_\verb*&sq&\_\verb*&fp&}|hdclindex{22}{}}{20}
+\indexentry{MandelbrotSetup={\verbatim@font \verb*&\MandelbrotSetup&}|hdclindex{1}{usage}}{1}
+\indexentry{MandelbrotSetup={\verbatim@font \verb*&\MandelbrotSetup&}|hdclindex{1}{usage}}{1}
+\indexentry{DrawMandelbrot={\verbatim@font \verb*&\DrawMandelbrot&}|hdclindex{2}{usage}}{1}
+\indexentry{DrawMandelbrot={\verbatim@font \verb*&\DrawMandelbrot&}|hdclindex{2}{usage}}{1}
+\indexentry{fp commands:=\pkg{fp} commands:>fp_new:N={\verbatim@font \verb*&\fp&\_\verb*&new:N&}|hdclindex{23}{}}{21}
+\indexentry{mandelbrot internal commands:=\pkg{mandelbrot} internal commands:>mandelbrot_temp_fp={\verbatim@font \verb*&\l&\_\_\verb*&mandelbrot&\_\verb*&temp&\_\verb*&fp&}|hdclindex{23}{}}{21}
+\indexentry{int commands:=\pkg{int} commands:>int_new:N={\verbatim@font \verb*&\int&\_\verb*&new:N&}|hdclindex{25}{}}{23}
+\indexentry{mandelbrot internal commands:=\pkg{mandelbrot} internal commands:>mandelbrot_iter_int={\verbatim@font \verb*&\l&\_\_\verb*&mandelbrot&\_\verb*&iter&\_\verb*&int&}|hdclindex{25}{}}{23}
+\indexentry{dim commands:=\pkg{dim} commands:>dim_new:N={\verbatim@font \verb*&\dim&\_\verb*&new:N&}|hdclindex{26}{}}{24}
+\indexentry{mandelbrot internal commands:=\pkg{mandelbrot} internal commands:>mandelbrot_pixel_size_dim={\verbatim@font \verb*&\l&\_\_\verb*&mandelbrot&\_\verb*&pixel&\_\verb*&size&\_\verb*&dim&}|hdclindex{26}{}}{24}
+\indexentry{tl commands:=\pkg{tl} commands:>tl_new:N={\verbatim@font \verb*&\tl&\_\verb*&new:N&}|hdclindex{27}{}}{25}
+\indexentry{mandelbrot internal commands:=\pkg{mandelbrot} internal commands:>mandelbrot_color_start_tl={\verbatim@font \verb*&\l&\_\_\verb*&mandelbrot&\_\verb*&color&\_\verb*&start&\_\verb*&tl&}|hdclindex{27}{}}{25}
+\indexentry{tl commands:=\pkg{tl} commands:>tl_new:N={\verbatim@font \verb*&\tl&\_\verb*&new:N&}|hdclindex{28}{}}{26}
+\indexentry{mandelbrot internal commands:=\pkg{mandelbrot} internal commands:>mandelbrot_color_end_tl={\verbatim@font \verb*&\l&\_\_\verb*&mandelbrot&\_\verb*&color&\_\verb*&end&\_\verb*&tl&}|hdclindex{28}{}}{26}
+\indexentry{keys commands:=\pkg{keys} commands:>keys_define:nn={\verbatim@font \verb*&\keys&\_\verb*&define:nn&}|hdclindex{29}{}}{27}
+\indexentry{mandelbrot internal commands:=\pkg{mandelbrot} internal commands:>mandelbrot_xmin_fp={\verbatim@font \verb*&\l&\_\_\verb*&mandelbrot&\_\verb*&xmin&\_\verb*&fp&}|hdclindex{31}{}}{29}
+\indexentry{mandelbrot internal commands:=\pkg{mandelbrot} internal commands:>mandelbrot_xmax_fp={\verbatim@font \verb*&\l&\_\_\verb*&mandelbrot&\_\verb*&xmax&\_\verb*&fp&}|hdclindex{33}{}}{31}
+\indexentry{mandelbrot internal commands:=\pkg{mandelbrot} internal commands:>mandelbrot_ymin_fp={\verbatim@font \verb*&\l&\_\_\verb*&mandelbrot&\_\verb*&ymin&\_\verb*&fp&}|hdclindex{35}{}}{33}
+\indexentry{mandelbrot internal commands:=\pkg{mandelbrot} internal commands:>mandelbrot_ymax_fp={\verbatim@font \verb*&\l&\_\_\verb*&mandelbrot&\_\verb*&ymax&\_\verb*&fp&}|hdclindex{37}{}}{35}
+\indexentry{mandelbrot internal commands:=\pkg{mandelbrot} internal commands:>mandelbrot_step_fp={\verbatim@font \verb*&\l&\_\_\verb*&mandelbrot&\_\verb*&step&\_\verb*&fp&}|hdclindex{39}{}}{37}
+\indexentry{mandelbrot internal commands:=\pkg{mandelbrot} internal commands:>mandelbrot_max_iter_fp={\verbatim@font \verb*&\l&\_\_\verb*&mandelbrot&\_\verb*&max&\_\verb*&iter&\_\verb*&fp&}|hdclindex{41}{}}{39}
+\indexentry{mandelbrot internal commands:=\pkg{mandelbrot} internal commands:>mandelbrot_pixel_size_dim={\verbatim@font \verb*&\l&\_\_\verb*&mandelbrot&\_\verb*&pixel&\_\verb*&size&\_\verb*&dim&}|hdclindex{43}{}}{41}
+\indexentry{mandelbrot internal commands:=\pkg{mandelbrot} internal commands:>mandelbrot_color_start_tl={\verbatim@font \verb*&\l&\_\_\verb*&mandelbrot&\_\verb*&color&\_\verb*&start&\_\verb*&tl&}|hdclindex{45}{}}{43}
+\indexentry{mandelbrot internal commands:=\pkg{mandelbrot} internal commands:>mandelbrot_color_end_tl={\verbatim@font \verb*&\l&\_\_\verb*&mandelbrot&\_\verb*&color&\_\verb*&end&\_\verb*&tl&}|hdclindex{47}{}}{45}
+\indexentry{NewDocumentCommand={\verbatim@font \verb*&\NewDocumentCommand&}|hdclindex{50}{}}{48}
+\indexentry{MandelbrotSetup={\verbatim@font \verb*&\MandelbrotSetup&}|hdclindex{50}{}}{48}
+\indexentry{keys commands:=\pkg{keys} commands:>keys_set:nn={\verbatim@font \verb*&\keys&\_\verb*&set:nn&}|hdclindex{52}{}}{50}
+\indexentry{NewDocumentCommand={\verbatim@font \verb*&\NewDocumentCommand&}|hdclindex{55}{}}{53}
+\indexentry{DrawMandelbrot={\verbatim@font \verb*&\DrawMandelbrot&}|hdclindex{55}{}}{53}
+\indexentry{mandelbrot commands:=\pkg{mandelbrot} commands:>mandelbrot_draw:={\verbatim@font \verb*&\mandelbrot&\_\verb*&draw:&}|hdclindex{57}{}}{55}
+\indexentry{cs commands:=\pkg{cs} commands:>cs_new:Nn={\verbatim@font \verb*&\cs&\_\verb*&new:Nn&}|hdclindex{59}{}}{57}
+\indexentry{mandelbrot commands:=\pkg{mandelbrot} commands:>mandelbrot_draw:={\verbatim@font \verb*&\mandelbrot&\_\verb*&draw:&}|hdclindex{59}{}}{57}
+\indexentry{par={\verbatim@font \verb*&\par&}|hdclindex{61}{}}{59}
+\indexentry{group commands:=\pkg{group} commands:>group_begin:={\verbatim@font \verb*&\group&\_\verb*&begin:&}|hdclindex{62}{}}{60}
+\indexentry{offinterlineskip={\verbatim@font \verb*&\offinterlineskip&}|hdclindex{63}{}}{61}
+\indexentry{fp commands:=\pkg{fp} commands:>fp_step_inline:nnnn={\verbatim@font \verb*&\fp&\_\verb*&step&\_\verb*&inline:nnnn&}|hdclindex{64}{}}{62}
+\indexentry{mandelbrot internal commands:=\pkg{mandelbrot} internal commands:>mandelbrot_ymin_fp={\verbatim@font \verb*&\l&\_\_\verb*&mandelbrot&\_\verb*&ymin&\_\verb*&fp&}|hdclindex{64}{}}{62}
+\indexentry{mandelbrot internal commands:=\pkg{mandelbrot} internal commands:>mandelbrot_step_fp={\verbatim@font \verb*&\l&\_\_\verb*&mandelbrot&\_\verb*&step&\_\verb*&fp&}|hdclindex{64}{}}{62}
+\indexentry{mandelbrot internal commands:=\pkg{mandelbrot} internal commands:>mandelbrot_ymax_fp={\verbatim@font \verb*&\l&\_\_\verb*&mandelbrot&\_\verb*&ymax&\_\verb*&fp&}|hdclindex{64}{}}{62}
+\indexentry{fp commands:=\pkg{fp} commands:>fp_set:Nn={\verbatim@font \verb*&\fp&\_\verb*&set:Nn&}|hdclindex{66}{}}{64}
+\indexentry{mandelbrot internal commands:=\pkg{mandelbrot} internal commands:>mandelbrot_cy_fp={\verbatim@font \verb*&\l&\_\_\verb*&mandelbrot&\_\verb*&cy&\_\verb*&fp&}|hdclindex{66}{}}{64}
+\indexentry{hbox commands:=\pkg{hbox} commands:>hbox_to_wd:nn={\verbatim@font \verb*&\hbox&\_\verb*&to&\_\verb*&wd:nn&}|hdclindex{67}{}}{65}
+\indexentry{linewidth={\verbatim@font \verb*&\linewidth&}|hdclindex{67}{}}{65}
+\indexentry{hss={\verbatim@font \verb*&\hss&}|hdclindex{69}{}}{67}
+\indexentry{fp commands:=\pkg{fp} commands:>fp_step_inline:nnnn={\verbatim@font \verb*&\fp&\_\verb*&step&\_\verb*&inline:nnnn&}|hdclindex{70}{}}{68}
+\indexentry{mandelbrot internal commands:=\pkg{mandelbrot} internal commands:>mandelbrot_xmin_fp={\verbatim@font \verb*&\l&\_\_\verb*&mandelbrot&\_\verb*&xmin&\_\verb*&fp&}|hdclindex{70}{}}{68}
+\indexentry{mandelbrot internal commands:=\pkg{mandelbrot} internal commands:>mandelbrot_step_fp={\verbatim@font \verb*&\l&\_\_\verb*&mandelbrot&\_\verb*&step&\_\verb*&fp&}|hdclindex{70}{}}{68}
+\indexentry{mandelbrot internal commands:=\pkg{mandelbrot} internal commands:>mandelbrot_xmax_fp={\verbatim@font \verb*&\l&\_\_\verb*&mandelbrot&\_\verb*&xmax&\_\verb*&fp&}|hdclindex{70}{}}{68}
+\indexentry{fp commands:=\pkg{fp} commands:>fp_set:Nn={\verbatim@font \verb*&\fp&\_\verb*&set:Nn&}|hdclindex{72}{}}{70}
+\indexentry{mandelbrot internal commands:=\pkg{mandelbrot} internal commands:>mandelbrot_cx_fp={\verbatim@font \verb*&\l&\_\_\verb*&mandelbrot&\_\verb*&cx&\_\verb*&fp&}|hdclindex{72}{}}{70}
+\indexentry{mandelbrot commands:=\pkg{mandelbrot} commands:>mandelbrot_calculate:={\verbatim@font \verb*&\mandelbrot&\_\verb*&calculate:&}|hdclindex{73}{}}{71}
+\indexentry{mandelbrot commands:=\pkg{mandelbrot} commands:>mandelbrot_render:={\verbatim@font \verb*&\mandelbrot&\_\verb*&render:&}|hdclindex{74}{}}{72}
+\indexentry{hss={\verbatim@font \verb*&\hss&}|hdclindex{76}{}}{74}
+\indexentry{par={\verbatim@font \verb*&\par&}|hdclindex{78}{}}{76}
+\indexentry{group commands:=\pkg{group} commands:>group_end:={\verbatim@font \verb*&\group&\_\verb*&end:&}|hdclindex{80}{}}{78}
+\indexentry{cs commands:=\pkg{cs} commands:>cs_new:Nn={\verbatim@font \verb*&\cs&\_\verb*&new:Nn&}|hdclindex{83}{}}{81}
+\indexentry{mandelbrot commands:=\pkg{mandelbrot} commands:>mandelbrot_calculate:={\verbatim@font \verb*&\mandelbrot&\_\verb*&calculate:&}|hdclindex{83}{}}{81}
+\indexentry{fp commands:=\pkg{fp} commands:>fp_zero:N={\verbatim@font \verb*&\fp&\_\verb*&zero:N&}|hdclindex{85}{}}{83}
+\indexentry{mandelbrot internal commands:=\pkg{mandelbrot} internal commands:>mandelbrot_zx_fp={\verbatim@font \verb*&\l&\_\_\verb*&mandelbrot&\_\verb*&zx&\_\verb*&fp&}|hdclindex{85}{}}{83}
+\indexentry{fp commands:=\pkg{fp} commands:>fp_zero:N={\verbatim@font \verb*&\fp&\_\verb*&zero:N&}|hdclindex{86}{}}{84}
+\indexentry{mandelbrot internal commands:=\pkg{mandelbrot} internal commands:>mandelbrot_zy_fp={\verbatim@font \verb*&\l&\_\_\verb*&mandelbrot&\_\verb*&zy&\_\verb*&fp&}|hdclindex{86}{}}{84}
+\indexentry{fp commands:=\pkg{fp} commands:>fp_zero:N={\verbatim@font \verb*&\fp&\_\verb*&zero:N&}|hdclindex{87}{}}{85}
+\indexentry{mandelbrot internal commands:=\pkg{mandelbrot} internal commands:>mandelbrot_zx_sq_fp={\verbatim@font \verb*&\l&\_\_\verb*&mandelbrot&\_\verb*&zx&\_\verb*&sq&\_\verb*&fp&}|hdclindex{87}{}}{85}
+\indexentry{fp commands:=\pkg{fp} commands:>fp_zero:N={\verbatim@font \verb*&\fp&\_\verb*&zero:N&}|hdclindex{88}{}}{86}
+\indexentry{mandelbrot internal commands:=\pkg{mandelbrot} internal commands:>mandelbrot_zy_sq_fp={\verbatim@font \verb*&\l&\_\_\verb*&mandelbrot&\_\verb*&zy&\_\verb*&sq&\_\verb*&fp&}|hdclindex{88}{}}{86}
+\indexentry{int commands:=\pkg{int} commands:>int_zero:N={\verbatim@font \verb*&\int&\_\verb*&zero:N&}|hdclindex{90}{}}{88}
+\indexentry{mandelbrot internal commands:=\pkg{mandelbrot} internal commands:>mandelbrot_iter_int={\verbatim@font \verb*&\l&\_\_\verb*&mandelbrot&\_\verb*&iter&\_\verb*&int&}|hdclindex{90}{}}{88}
+\indexentry{bool commands:=\pkg{bool} commands:>bool_do_while:nn={\verbatim@font \verb*&\bool&\_\verb*&do&\_\verb*&while:nn&}|hdclindex{92}{}}{90}
+\indexentry{bool commands:=\pkg{bool} commands:>bool_lazy_and_p:nn={\verbatim@font \verb*&\bool&\_\verb*&lazy&\_\verb*&and&\_\verb*&p:nn&}|hdclindex{94}{}}{92}
+\indexentry{int commands:=\pkg{int} commands:>int_compare_p:nNn={\verbatim@font \verb*&\int&\_\verb*&compare&\_\verb*&p:nNn&}|hdclindex{95}{}}{93}
+\indexentry{mandelbrot internal commands:=\pkg{mandelbrot} internal commands:>mandelbrot_iter_int={\verbatim@font \verb*&\l&\_\_\verb*&mandelbrot&\_\verb*&iter&\_\verb*&int&}|hdclindex{95}{}}{93}
+\indexentry{fp commands:=\pkg{fp} commands:>fp_to_int:n={\verbatim@font \verb*&\fp&\_\verb*&to&\_\verb*&int:n&}|hdclindex{95}{}}{93}
+\indexentry{mandelbrot internal commands:=\pkg{mandelbrot} internal commands:>mandelbrot_max_iter_fp={\verbatim@font \verb*&\l&\_\_\verb*&mandelbrot&\_\verb*&max&\_\verb*&iter&\_\verb*&fp&}|hdclindex{95}{}}{93}
+\indexentry{fp commands:=\pkg{fp} commands:>fp_compare_p:nNn={\verbatim@font \verb*&\fp&\_\verb*&compare&\_\verb*&p:nNn&}|hdclindex{96}{}}{94}
+\indexentry{mandelbrot internal commands:=\pkg{mandelbrot} internal commands:>mandelbrot_zx_sq_fp={\verbatim@font \verb*&\l&\_\_\verb*&mandelbrot&\_\verb*&zx&\_\verb*&sq&\_\verb*&fp&}|hdclindex{96}{}}{94}
+\indexentry{mandelbrot internal commands:=\pkg{mandelbrot} internal commands:>mandelbrot_zy_sq_fp={\verbatim@font \verb*&\l&\_\_\verb*&mandelbrot&\_\verb*&zy&\_\verb*&sq&\_\verb*&fp&}|hdclindex{96}{}}{94}
+\indexentry{fp commands:=\pkg{fp} commands:>fp_set:Nn={\verbatim@font \verb*&\fp&\_\verb*&set:Nn&}|hdclindex{100}{}}{98}
+\indexentry{mandelbrot internal commands:=\pkg{mandelbrot} internal commands:>mandelbrot_temp_fp={\verbatim@font \verb*&\l&\_\_\verb*&mandelbrot&\_\verb*&temp&\_\verb*&fp&}|hdclindex{100}{}}{98}
+\indexentry{mandelbrot internal commands:=\pkg{mandelbrot} internal commands:>mandelbrot_zx_fp={\verbatim@font \verb*&\l&\_\_\verb*&mandelbrot&\_\verb*&zx&\_\verb*&fp&}|hdclindex{100}{}}{98}
+\indexentry{mandelbrot internal commands:=\pkg{mandelbrot} internal commands:>mandelbrot_zy_fp={\verbatim@font \verb*&\l&\_\_\verb*&mandelbrot&\_\verb*&zy&\_\verb*&fp&}|hdclindex{100}{}}{98}
+\indexentry{mandelbrot internal commands:=\pkg{mandelbrot} internal commands:>mandelbrot_cy_fp={\verbatim@font \verb*&\l&\_\_\verb*&mandelbrot&\_\verb*&cy&\_\verb*&fp&}|hdclindex{100}{}}{98}
+\indexentry{fp commands:=\pkg{fp} commands:>fp_set:Nn={\verbatim@font \verb*&\fp&\_\verb*&set:Nn&}|hdclindex{102}{}}{100}
+\indexentry{mandelbrot internal commands:=\pkg{mandelbrot} internal commands:>mandelbrot_zx_fp={\verbatim@font \verb*&\l&\_\_\verb*&mandelbrot&\_\verb*&zx&\_\verb*&fp&}|hdclindex{102}{}}{100}
+\indexentry{mandelbrot internal commands:=\pkg{mandelbrot} internal commands:>mandelbrot_zx_sq_fp={\verbatim@font \verb*&\l&\_\_\verb*&mandelbrot&\_\verb*&zx&\_\verb*&sq&\_\verb*&fp&}|hdclindex{102}{}}{100}
+\indexentry{mandelbrot internal commands:=\pkg{mandelbrot} internal commands:>mandelbrot_zy_sq_fp={\verbatim@font \verb*&\l&\_\_\verb*&mandelbrot&\_\verb*&zy&\_\verb*&sq&\_\verb*&fp&}|hdclindex{102}{}}{100}
+\indexentry{mandelbrot internal commands:=\pkg{mandelbrot} internal commands:>mandelbrot_cx_fp={\verbatim@font \verb*&\l&\_\_\verb*&mandelbrot&\_\verb*&cx&\_\verb*&fp&}|hdclindex{102}{}}{100}
+\indexentry{fp commands:=\pkg{fp} commands:>fp_set:Nn={\verbatim@font \verb*&\fp&\_\verb*&set:Nn&}|hdclindex{103}{}}{101}
+\indexentry{mandelbrot internal commands:=\pkg{mandelbrot} internal commands:>mandelbrot_zy_fp={\verbatim@font \verb*&\l&\_\_\verb*&mandelbrot&\_\verb*&zy&\_\verb*&fp&}|hdclindex{103}{}}{101}
+\indexentry{mandelbrot internal commands:=\pkg{mandelbrot} internal commands:>mandelbrot_temp_fp={\verbatim@font \verb*&\l&\_\_\verb*&mandelbrot&\_\verb*&temp&\_\verb*&fp&}|hdclindex{103}{}}{101}
+\indexentry{fp commands:=\pkg{fp} commands:>fp_set:Nn={\verbatim@font \verb*&\fp&\_\verb*&set:Nn&}|hdclindex{104}{}}{102}
+\indexentry{mandelbrot internal commands:=\pkg{mandelbrot} internal commands:>mandelbrot_zx_sq_fp={\verbatim@font \verb*&\l&\_\_\verb*&mandelbrot&\_\verb*&zx&\_\verb*&sq&\_\verb*&fp&}|hdclindex{104}{}}{102}
+\indexentry{mandelbrot internal commands:=\pkg{mandelbrot} internal commands:>mandelbrot_zx_fp={\verbatim@font \verb*&\l&\_\_\verb*&mandelbrot&\_\verb*&zx&\_\verb*&fp&}|hdclindex{104}{}}{102}
+\indexentry{mandelbrot internal commands:=\pkg{mandelbrot} internal commands:>mandelbrot_zx_fp={\verbatim@font \verb*&\l&\_\_\verb*&mandelbrot&\_\verb*&zx&\_\verb*&fp&}|hdclindex{104}{}}{102}
+\indexentry{fp commands:=\pkg{fp} commands:>fp_set:Nn={\verbatim@font \verb*&\fp&\_\verb*&set:Nn&}|hdclindex{105}{}}{103}
+\indexentry{mandelbrot internal commands:=\pkg{mandelbrot} internal commands:>mandelbrot_zy_sq_fp={\verbatim@font \verb*&\l&\_\_\verb*&mandelbrot&\_\verb*&zy&\_\verb*&sq&\_\verb*&fp&}|hdclindex{105}{}}{103}
+\indexentry{mandelbrot internal commands:=\pkg{mandelbrot} internal commands:>mandelbrot_zy_fp={\verbatim@font \verb*&\l&\_\_\verb*&mandelbrot&\_\verb*&zy&\_\verb*&fp&}|hdclindex{105}{}}{103}
+\indexentry{mandelbrot internal commands:=\pkg{mandelbrot} internal commands:>mandelbrot_zy_fp={\verbatim@font \verb*&\l&\_\_\verb*&mandelbrot&\_\verb*&zy&\_\verb*&fp&}|hdclindex{105}{}}{103}
+\indexentry{int commands:=\pkg{int} commands:>int_incr:N={\verbatim@font \verb*&\int&\_\verb*&incr:N&}|hdclindex{106}{}}{104}
+\indexentry{mandelbrot internal commands:=\pkg{mandelbrot} internal commands:>mandelbrot_iter_int={\verbatim@font \verb*&\l&\_\_\verb*&mandelbrot&\_\verb*&iter&\_\verb*&int&}|hdclindex{106}{}}{104}
+\indexentry{cs commands:=\pkg{cs} commands:>cs_new:Nn={\verbatim@font \verb*&\cs&\_\verb*&new:Nn&}|hdclindex{110}{}}{108}
+\indexentry{mandelbrot commands:=\pkg{mandelbrot} commands:>mandelbrot_render:={\verbatim@font \verb*&\mandelbrot&\_\verb*&render:&}|hdclindex{110}{}}{108}
+\indexentry{int commands:=\pkg{int} commands:>int_compare:nNnTF={\verbatim@font \verb*&\int&\_\verb*&compare:nNnTF&}|hdclindex{112}{}}{110}
+\indexentry{mandelbrot internal commands:=\pkg{mandelbrot} internal commands:>mandelbrot_iter_int={\verbatim@font \verb*&\l&\_\_\verb*&mandelbrot&\_\verb*&iter&\_\verb*&int&}|hdclindex{112}{}}{110}
+\indexentry{fp commands:=\pkg{fp} commands:>fp_to_int:n={\verbatim@font \verb*&\fp&\_\verb*&to&\_\verb*&int:n&}|hdclindex{112}{}}{110}
+\indexentry{mandelbrot internal commands:=\pkg{mandelbrot} internal commands:>mandelbrot_max_iter_fp={\verbatim@font \verb*&\l&\_\_\verb*&mandelbrot&\_\verb*&max&\_\verb*&iter&\_\verb*&fp&}|hdclindex{112}{}}{110}
+\indexentry{color={\verbatim@font \verb*&\color&}|hdclindex{113}{}}{111}
+\indexentry{fp commands:=\pkg{fp} commands:>fp_set:Nn={\verbatim@font \verb*&\fp&\_\verb*&set:Nn&}|hdclindex{115}{}}{113}
+\indexentry{mandelbrot internal commands:=\pkg{mandelbrot} internal commands:>mandelbrot_temp_fp={\verbatim@font \verb*&\l&\_\_\verb*&mandelbrot&\_\verb*&temp&\_\verb*&fp&}|hdclindex{115}{}}{113}
+\indexentry{mandelbrot internal commands:=\pkg{mandelbrot} internal commands:>mandelbrot_iter_int={\verbatim@font \verb*&\l&\_\_\verb*&mandelbrot&\_\verb*&iter&\_\verb*&int&}|hdclindex{115}{}}{113}
+\indexentry{mandelbrot internal commands:=\pkg{mandelbrot} internal commands:>mandelbrot_max_iter_fp={\verbatim@font \verb*&\l&\_\_\verb*&mandelbrot&\_\verb*&max&\_\verb*&iter&\_\verb*&fp&}|hdclindex{115}{}}{113}
+\indexentry{color={\verbatim@font \verb*&\color&}|hdclindex{116}{}}{114}
+\indexentry{mandelbrot internal commands:=\pkg{mandelbrot} internal commands:>mandelbrot_color_start_tl={\verbatim@font \verb*&\l&\_\_\verb*&mandelbrot&\_\verb*&color&\_\verb*&start&\_\verb*&tl&}|hdclindex{116}{}}{114}
+\indexentry{fp commands:=\pkg{fp} commands:>fp_to_decimal:N={\verbatim@font \verb*&\fp&\_\verb*&to&\_\verb*&decimal:N&}|hdclindex{116}{}}{114}
+\indexentry{mandelbrot internal commands:=\pkg{mandelbrot} internal commands:>mandelbrot_temp_fp={\verbatim@font \verb*&\l&\_\_\verb*&mandelbrot&\_\verb*&temp&\_\verb*&fp&}|hdclindex{116}{}}{114}
+\indexentry{mandelbrot internal commands:=\pkg{mandelbrot} internal commands:>mandelbrot_color_end_tl={\verbatim@font \verb*&\l&\_\_\verb*&mandelbrot&\_\verb*&color&\_\verb*&end&\_\verb*&tl&}|hdclindex{116}{}}{114}
+\indexentry{rule={\verbatim@font \verb*&\rule&}|hdclindex{118}{}}{116}
+\indexentry{mandelbrot internal commands:=\pkg{mandelbrot} internal commands:>mandelbrot_pixel_size_dim={\verbatim@font \verb*&\l&\_\_\verb*&mandelbrot&\_\verb*&pixel&\_\verb*&size&\_\verb*&dim&}|hdclindex{118}{}}{116}
+\indexentry{mandelbrot internal commands:=\pkg{mandelbrot} internal commands:>mandelbrot_pixel_size_dim={\verbatim@font \verb*&\l&\_\_\verb*&mandelbrot&\_\verb*&pixel&\_\verb*&size&\_\verb*&dim&}|hdclindex{118}{}}{116}
